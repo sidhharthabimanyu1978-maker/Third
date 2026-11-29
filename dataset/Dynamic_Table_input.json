@@ -2,7 +2,7 @@
 	"name": "Dynamic_Table_input",
 	"properties": {
 		"linkedServiceName": {
-			"referenceName": "LS_SQL",
+			"referenceName": "AzureSqlDatabase1",
 			"type": "LinkedServiceReference"
 		},
 		"parameters": {
@@ -14,7 +14,6 @@
 		"type": "AzureSqlTable",
 		"schema": [],
 		"typeProperties": {
-			"schema": "dbo",
 			"table": {
 				"value": "@dataset().tbl_name",
 				"type": "Expression"
