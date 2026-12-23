@@ -1,0 +1,30 @@
+{
+	"name": "tr_tumbling_window",
+	"properties": {
+		"annotations": [],
+		"runtimeState": "Started",
+		"pipeline": {
+			"pipelineReference": {
+				"referenceName": "pl_TriggerDemo",
+				"type": "PipelineReference"
+			},
+			"parameters": {
+				"p_triggerTime": "4"
+			}
+		},
+		"type": "TumblingWindowTrigger",
+		"typeProperties": {
+			"frequency": "Minute",
+			"interval": 15,
+			"startTime": "2026-12-22T09:00:00Z",
+			"endTime": "2026-12-23T23:55:00Z",
+			"delay": "00:00:00",
+			"maxConcurrency": 1,
+			"retryPolicy": {
+				"count": 1,
+				"intervalInSeconds": 30
+			},
+			"dependsOn": []
+		}
+	}
+}
