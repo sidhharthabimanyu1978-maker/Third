@@ -35,10 +35,6 @@
 			"type": "string",
 			"defaultValue": "Sidhharth"
 		},
-		"tr_tumbling_window_properties_pipeline_parameters_p_triggerTime": {
-			"type": "string",
-			"defaultValue": "15"
-		},
 		"containerUri": {
 			"type": "string",
 			"metadata": "URI to storage account containing linked ARM templates"
@@ -86,9 +82,6 @@
 					},
 					"AzureSqlDatabase1_properties_typeProperties_userName": {
 						"value": "[parameters('AzureSqlDatabase1_properties_typeProperties_userName')]"
-					},
-					"tr_tumbling_window_properties_pipeline_parameters_p_triggerTime": {
-						"value": "[parameters('tr_tumbling_window_properties_pipeline_parameters_p_triggerTime')]"
 					}
 				}
 			},
