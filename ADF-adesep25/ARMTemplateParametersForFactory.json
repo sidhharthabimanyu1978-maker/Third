@@ -26,7 +26,7 @@
 		"AzureSqlDatabase1_properties_typeProperties_userName": {
 			"value": "Sidhharth"
 		},
-		"tr_scheduleDemo_properties_pl_TriggerDemo_parameters_p_triggerTime": {
+		"tr_tumbling_window_properties_pipeline_parameters_p_triggerTime": {
 			"value": "4"
 		}
 	}

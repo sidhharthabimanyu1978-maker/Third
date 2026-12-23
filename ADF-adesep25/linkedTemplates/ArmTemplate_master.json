@@ -35,7 +35,7 @@
 			"type": "string",
 			"defaultValue": "Sidhharth"
 		},
-		"tr_scheduleDemo_properties_pl_TriggerDemo_parameters_p_triggerTime": {
+		"tr_tumbling_window_properties_pipeline_parameters_p_triggerTime": {
 			"type": "string",
 			"defaultValue": "4"
 		},
@@ -87,8 +87,8 @@
 					"AzureSqlDatabase1_properties_typeProperties_userName": {
 						"value": "[parameters('AzureSqlDatabase1_properties_typeProperties_userName')]"
 					},
-					"tr_scheduleDemo_properties_pl_TriggerDemo_parameters_p_triggerTime": {
-						"value": "[parameters('tr_scheduleDemo_properties_pl_TriggerDemo_parameters_p_triggerTime')]"
+					"tr_tumbling_window_properties_pipeline_parameters_p_triggerTime": {
+						"value": "[parameters('tr_tumbling_window_properties_pipeline_parameters_p_triggerTime')]"
 					}
 				}
 			},
