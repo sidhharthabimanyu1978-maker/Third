@@ -34,6 +34,10 @@
 		"AzureSqlDatabase1_properties_typeProperties_userName": {
 			"type": "string",
 			"defaultValue": "Sidhharth"
+		},
+		"tr_scheduleDemo_properties_pl_TriggerDemo_parameters_p_triggerTime": {
+			"type": "string",
+			"defaultValue": "4"
 		}
 	},
 	"variables": {
@@ -217,6 +221,38 @@
 			},
 			"dependsOn": [
 				"[concat(variables('factoryId'), '/linkedServices/AzureBlobStorage1')]"
+			]
+		},
+		{
+			"name": "[concat(parameters('factoryName'), '/tr_scheduleDemo')]",
+			"type": "Microsoft.DataFactory/factories/triggers",
+			"apiVersion": "2018-06-01",
+			"properties": {
+				"annotations": [],
+				"runtimeState": "Started",
+				"pipelines": [
+					{
+						"pipelineReference": {
+							"referenceName": "pl_TriggerDemo",
+							"type": "PipelineReference"
+						},
+						"parameters": {
+							"p_triggerTime": "[parameters('tr_scheduleDemo_properties_pl_TriggerDemo_parameters_p_triggerTime')]"
+						}
+					}
+				],
+				"type": "ScheduleTrigger",
+				"typeProperties": {
+					"recurrence": {
+						"frequency": "Minute",
+						"interval": 1,
+						"startTime": "2026-12-22T09:21:00",
+						"timeZone": "India Standard Time"
+					}
+				}
+			},
+			"dependsOn": [
+				"[concat(variables('factoryId'), '/pipelines/pl_TriggerDemo')]"
 			]
 		}
 	]
