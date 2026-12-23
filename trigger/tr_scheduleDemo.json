@@ -1,0 +1,27 @@
+{
+	"name": "tr_scheduleDemo",
+	"properties": {
+		"annotations": [],
+		"runtimeState": "Started",
+		"pipelines": [
+			{
+				"pipelineReference": {
+					"referenceName": "pl_TriggerDemo",
+					"type": "PipelineReference"
+				},
+				"parameters": {
+					"p_triggerTime": "4"
+				}
+			}
+		],
+		"type": "ScheduleTrigger",
+		"typeProperties": {
+			"recurrence": {
+				"frequency": "Minute",
+				"interval": 1,
+				"startTime": "2026-12-22T09:21:00",
+				"timeZone": "India Standard Time"
+			}
+		}
+	}
+}
