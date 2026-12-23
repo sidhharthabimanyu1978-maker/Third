@@ -37,7 +37,7 @@
 		},
 		"tr_tumbling_window_properties_pipeline_parameters_p_triggerTime": {
 			"type": "string",
-			"defaultValue": "4"
+			"defaultValue": "15"
 		}
 	},
 	"variables": {
