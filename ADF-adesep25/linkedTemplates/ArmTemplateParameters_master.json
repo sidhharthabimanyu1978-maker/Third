@@ -17,9 +17,6 @@
 		"AzureDataLakeStorage1_properties_typeProperties_url": {
 			"value": "https://stgadls25.dfs.core.windows.net/"
 		},
-		"AzureKeyVault1_properties_typeProperties_baseUrl": {
-			"value": "https://kv-adf-dec.vault.azure.net/"
-		},
 		"AzureSqlDatabase1_properties_typeProperties_server": {
 			"value": "adesqlserver25.database.windows.net"
 		},
@@ -28,15 +25,6 @@
 		},
 		"AzureSqlDatabase1_properties_typeProperties_userName": {
 			"value": "Sidhharth"
-		},
-		"AzureSqlDatabase2_properties_typeProperties_server": {
-			"value": "adesqlserver25.database.windows.net"
-		},
-		"AzureSqlDatabase2_properties_typeProperties_database": {
-			"value": "sqldbsep25"
-		},
-		"AzureSqlDatabase2_properties_typeProperties_userName": {
-			"value": "Siddharth"
 		},
 		"containerUri": {
 			"value": ""
