@@ -17,6 +17,9 @@
 		"AzureDataLakeStorage1_properties_typeProperties_url": {
 			"value": "https://stgadls25.dfs.core.windows.net/"
 		},
+		"AzureKeyVault1_properties_typeProperties_baseUrl": {
+			"value": "https://kv-adf-dec.vault.azure.net/"
+		},
 		"AzureSqlDatabase1_properties_typeProperties_server": {
 			"value": "adesqlserver25.database.windows.net"
 		},
@@ -26,8 +29,14 @@
 		"AzureSqlDatabase1_properties_typeProperties_userName": {
 			"value": "Sidhharth"
 		},
-		"trigger_event_properties_typeProperties_scope": {
-			"value": "/subscriptions/af10c4cd-169e-451a-850c-d84fd440c49f/resourceGroups/RG-ADESEP25/providers/Microsoft.Storage/storageAccounts/stgadls25"
+		"AzureSqlDatabase2_properties_typeProperties_server": {
+			"value": "adesqlserver25.database.windows.net"
+		},
+		"AzureSqlDatabase2_properties_typeProperties_database": {
+			"value": "sqldbsep25"
+		},
+		"AzureSqlDatabase2_properties_typeProperties_userName": {
+			"value": "Siddharth"
 		}
 	}
 }
